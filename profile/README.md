@@ -1,6 +1,6 @@
 <div align="center">
 
-# Far Beyond
+# Far Beyond LLC
 
 **We build the tools and worlds that take games further.**
 
